@@ -2,7 +2,7 @@ import jwt from 'jsonwebtoken';
 import userSchema from './Models/user.model.js';
 import bookSchema from './Models/book.model.js'
 import orderSchema from './Models/order.model.js'
-import Issue from "./models/issue.model.js"; 
+import Issue from "./Models/issue.model.js"; 
 // import { validationResult } from "express-validator";
 import nodemailer from "nodemailer";
 // import pkg from "jsonwebtoken";
